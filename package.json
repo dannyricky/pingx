@@ -9,10 +9,20 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@react-navigation/native": "^7.1.26",
+    "@react-navigation/native-stack": "^7.9.0",
+    "body-parser": "^2.2.1",
+    "dotenv": "^17.2.3",
     "expo": "~54.0.30",
     "expo-status-bar": "~3.0.9",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0",
+    "node-telegram-bot-api": "^0.67.0",
+    "nodemailer": "^7.0.12",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0"
   },
   "private": true
 }
